@@ -332,15 +332,15 @@ def main():
             result = EmailExtraction(**processed)
             results.append(result.dict())
         except Exception as e:
-            print(f"⚠️  Error processing {email_id}: {e}")
+            print(f"  Error processing {email_id}: {e}")
             results.append(empty_result)
     
     # Save results
     with open("output.json", "w", encoding="utf-8") as f:
         json.dump(results, f, indent=2, ensure_ascii=False)
     
-    print(f"\n✅ Successfully processed {len(results)} emails")
-    print("✅ output.json generated")
+    print(f"\n Successfully processed {len(results)} emails")
+    print(" output.json generated")
 
 
 if __name__ == "__main__":
